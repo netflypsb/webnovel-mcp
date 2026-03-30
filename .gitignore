@@ -32,5 +32,9 @@ node_modules/
 package-lock.json
 webnovel-mcp-server/
 
+# Reference/Planning files (not source code)
+00.STAGE1/
+webnovel-author/
+
 # Test project directories
 test-project/
