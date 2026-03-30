@@ -1,0 +1,11 @@
+{
+    "story_timeline": [],
+    "time_tracking": {
+        "story_start_date": "",
+        "current_date": "",
+        "total_time_elapsed": "",
+        "protagonist_age_at_start": null,
+        "protagonist_current_age": null
+    },
+    "time_skip_log": []
+}

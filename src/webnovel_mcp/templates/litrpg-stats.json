@@ -1,0 +1,37 @@
+{
+    "character_name": "",
+    "system_name": "The System",
+    "last_updated_chapter": 0,
+    "basic_info": {
+        "level": 1,
+        "class": "None",
+        "subclass": null,
+        "race": "Human",
+        "experience": {"current": 0, "to_next_level": 100}
+    },
+    "primary_stats": {
+        "strength": {"base": 10, "bonus": 0, "total": 10},
+        "dexterity": {"base": 10, "bonus": 0, "total": 10},
+        "constitution": {"base": 10, "bonus": 0, "total": 10},
+        "intelligence": {"base": 10, "bonus": 0, "total": 10},
+        "wisdom": {"base": 10, "bonus": 0, "total": 10},
+        "charisma": {"base": 10, "bonus": 0, "total": 10}
+    },
+    "derived_stats": {
+        "health": {"current": 100, "max": 100},
+        "mana": {"current": 50, "max": 50},
+        "stamina": {"current": 100, "max": 100}
+    },
+    "skills": [],
+    "passive_abilities": [],
+    "titles": [],
+    "inventory": {"slots_total": 20, "slots_used": 0, "gold": 0, "items": []},
+    "equipment": {
+        "weapon": null, "armor": null, "helmet": null,
+        "gloves": null, "boots": null, "accessory_1": null, "accessory_2": null
+    },
+    "quests": {"main": [], "side": [], "completed": []},
+    "stat_history": [],
+    "level_up_history": [],
+    "notes": ""
+}

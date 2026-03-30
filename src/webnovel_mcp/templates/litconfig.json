@@ -1,0 +1,31 @@
+{
+    "litrepo_version": "1.0",
+    "title": "My Webnovel",
+    "author": ["Author Name"],
+    "project_type": "fiction",
+    "format": "webnovel",
+    "premise": "",
+    "target_wordcount": 500000,
+    "current_status": "planning",
+    "structure": {
+        "root_folders": ["characters", "worldbuilding", "chapters", "arcs", "metadata"],
+        "chapter_naming_convention": "chapter-{nnn}",
+        "summary_generation": true
+    },
+    "fiction": {
+        "genre": "progression-fantasy",
+        "subgenre": "",
+        "perspective": "third-person-limited",
+        "total_arcs": 5,
+        "chapters_per_arc": 40,
+        "arcs": []
+    },
+    "ai": {
+        "allowed": true,
+        "tool_id": "webnovel-mcp",
+        "style_guide": "style-guide.md",
+        "max_context_files": 20
+    },
+    "version": "1.0.0",
+    "last_modified": ""
+}

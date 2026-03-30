@@ -1,0 +1,38 @@
+{
+    "title": "My Webnovel",
+    "author": "Author Name",
+    "genre": "progression fantasy",
+    "subgenres": [],
+    "format": "webnovel",
+    "target_platforms": ["RoyalRoad", "ScribbleHub"],
+    "total_planned_chapters": 200,
+    "current_chapter": 0,
+    "total_words": 0,
+    "words_per_chapter_target": 2500,
+    "current_arc": 1,
+    "current_arc_name": "",
+    "total_planned_arcs": 5,
+    "tone": "epic with moments of levity",
+    "perspective": "third-person limited",
+    "tense": "past",
+    "series_type": "ongoing serial",
+    "update_schedule": "3 chapters per week",
+    "core_themes": [],
+    "tropes": [],
+    "author_voice_rules": [
+        "Show don't tell for character emotions",
+        "Every chapter MUST end on cliffhanger or revelation",
+        "Action scenes: short sentences, visceral details",
+        "Dialogue: character-specific speech patterns"
+    ],
+    "power_system": {
+        "name": "",
+        "type": "",
+        "stages": []
+    },
+    "metadata": {
+        "created": "",
+        "last_updated": "",
+        "tool_version": "webnovel-mcp@0.1.0"
+    }
+}

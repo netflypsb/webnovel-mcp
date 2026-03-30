@@ -1,0 +1,26 @@
+{
+    "world_name": "",
+    "current_chapter": 0,
+    "last_updated": "",
+    "political_state": {
+        "major_factions": [],
+        "conflicts": [],
+        "alliances": []
+    },
+    "geography": {
+        "regions": []
+    },
+    "timeline": {
+        "current_date": "",
+        "time_tracking_system": "",
+        "major_events": []
+    },
+    "power_system_state": {
+        "known_peak_power": "",
+        "protagonist_rank_globally": "",
+        "power_ceiling_awareness": ""
+    },
+    "active_threats": [],
+    "mysteries": [],
+    "notes": ""
+}
